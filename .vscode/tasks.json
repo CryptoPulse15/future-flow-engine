@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "test", "type": "shell", "command": "pytest", "group": "test"},
+    {"label": "quality", "type": "shell", "command": "ruff check . && mypy src/future_flow && pytest", "group": "build"},
+    {"label": "api", "type": "shell", "command": "uvicorn future_flow.api.app:app --reload", "isBackground": true},
+    {"label": "dashboard", "type": "shell", "command": "streamlit run src/future_flow/dashboard.py", "isBackground": true}
+  ]
+}
+

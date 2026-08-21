@@ -1,0 +1,16 @@
+engine:
+  horizon_minutes: 240
+  max_staleness_seconds: 120
+  min_data_quality: 0.80
+  min_edge_bps: 12.0
+  max_signal_confidence: 0.85
+costs:
+  spread_bps: 2.0
+  slippage_bps: 4.0
+  funding_bps: 1.0
+weights:
+  ignition: 0.25
+  fuel: 0.30
+  propagation: 0.25
+  regime: 0.20
+
